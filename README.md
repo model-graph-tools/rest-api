@@ -6,7 +6,7 @@ A lightweight [Quarkus](https://quarkus.io/) REST API for querying the WildFly m
 
 The MGT ecosystem indexes the WildFly management model into a Neo4j graph database. This REST API sits in front of that database and exposes purpose-built endpoints for:
 
-- **Unified search** across resources, attributes, and capabilities
+- **Unified search** across resources, attributes, operations, and capabilities
 - **Health/ping** for service discovery
 - **Version** information for client compatibility checks
 - **Capability references** for cross-subsystem navigation
